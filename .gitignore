@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 데이터: 재배포 허용이 확인되지 않아 올리지 않음 (안내 파일만 올림)
+data/*
+!data/README.md
+
+# 개인용 Claude 지시 (원래 위치는 저장소 바깥. 실수 방지용)
+CLAUDE.local.md
+
+# 비밀 정보
+.env
+.streamlit/secrets.toml
+
+# 실행 부산물
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
