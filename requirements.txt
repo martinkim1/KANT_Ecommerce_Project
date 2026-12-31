@@ -1,0 +1,13 @@
+# 설치: pip install -r requirements.txt
+# 첫 실행에 성공하면 실제로 설치된 버전을 적어 고정한다 (예: pandas==x.y.z)
+pandas
+numpy
+openpyxl
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
+jupyter
+streamlit
+# XGBoost를 비교 모델로 정하면 아래 줄의 #을 지운다
+# xgboost
